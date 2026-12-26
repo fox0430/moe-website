@@ -57,7 +57,7 @@ anchor = "smart"
 [languages.en]
 [languages.en.params]
 title = "moe"
-description = "A CLI based editor in Nim"
+description = "A Vim-inspired terminal text editor written in Nim"
 languageName ="English"
 # Weight used for sorting.
 weight = 1

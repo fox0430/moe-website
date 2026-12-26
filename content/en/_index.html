@@ -9,44 +9,60 @@ linkTitle = "Moe Editor"
 	<a class="btn btn-lg btn-primary mr-3 mb-4" href="https://github.com/fox0430/moe">
 		Download <i class="fab fa-github ml-2 "></i>
 	</a>
-	<p class="lead mt-5">A CLI editor written in Nim</p>
+	<p class="lead mt-5">A Vim-inspired terminal text editor written in Nim</p>
 	{{< blocks/link-down color="white" >}}
 </div>
 {{< /blocks/cover >}}
 
 
 {{% blocks/lead color="dark" %}}
-**Features**
+<strong>Features</strong>
 {{% /blocks/lead %}}
 
-{{< blocks/section color="dark" >}}
+{{< blocks/section color="dark" type="row" >}}
 
 {{% blocks/feature icon="fa-lightbulb" title="Written in Nim" url="https://nim-lang.org" %}}
-moe is developed using **Nim**, a statically typed, compiled language. This provides us with native executables, a modern type system, memory management, a macro system, and more!
+moe is written in **Nim**, a statically typed language that compiles to native executables. Install it with a single command: `nimble install moe`.
 {{% /blocks/feature %}}
 
-{{% blocks/feature icon="fa-lightbulb" title="Vim-like Modes and Keybinds" %}}
-moe is heavily inspired by Vim. It supports Vim-like keybindings as well as multiple modes (normal, insert, visual, command, etc.).
+{{% blocks/feature icon="fa-lightbulb" title="Vim-like Modes and Keybindings" url="https://github.com/fox0430/moe/blob/develop/documents/howtouse.md" %}}
+If you know Vi or Vim, you can start using moe right away. It has the modes you expect (Normal, Insert, Visual, Replace, Command), along with registers, macros, split windows, and tab pages.
 {{% /blocks/feature %}}
 
-{{% blocks/feature icon="fa-lightbulb" title="GapBuffer" %}}
-moe uses a GapBuffer for buffer management; it's a data structure well-suited for text editors.
+{{% blocks/feature icon="fa-lightbulb" title="Selectable Buffer Backends" url="https://github.com/fox0430/moe/blob/develop/documents/features.md#buffer-backends" %}}
+Text is stored in a gap buffer, sqrt decomposition, rope, or piece table. By default, moe chooses one based on file size, or you can pick one yourself.
 {{% /blocks/feature %}}
 
 {{< /blocks/section >}}
 
-{{< blocks/section color="dark" >}}
+{{< blocks/section color="dark" type="row" >}}
 
-{{% blocks/feature icon="fa-lightbulb" title="Unicode" %}}
-moe supports UTF-8 and other encodings, including full-width characters.
+{{% blocks/feature icon="fa-lightbulb" title="Syntax Highlighting and Themes" %}}
+moe highlights more than 25 languages and file formats. It supports 24-bit color, comes with One Dark as the default theme, and can also use your VS Code theme.
 {{% /blocks/feature %}}
 
-{{% blocks/feature icon="fa-lightbulb" title="Autocomplete" %}}
-moe has a simple autocomplete, no complicated settings required! moe will suggest words from open buffers.
+{{% blocks/feature icon="fa-lightbulb" title="Completion and LSP" url="https://github.com/fox0430/moe/blob/develop/documents/lsp.md" %}}
+moe suggests words from open buffers with no setup. Turn on Language Server Protocol support (work in progress) for diagnostics, hover, go to definition, rename, and more.
 {{% /blocks/feature %}}
 
-{{% blocks/feature icon="fa-lightbulb" title="Configure with TOML" %}}
-moe supports an easy-to-write configuration file using TOML.
+{{% blocks/feature icon="fa-lightbulb" title="Fuzzy Picker" url="https://github.com/fox0430/moe/blob/develop/documents/howtouse.md#picker" %}}
+Find files, open buffers, or text across your project in a list that filters as you type, with a preview of the selected item.
+{{% /blocks/feature %}}
+
+{{< /blocks/section >}}
+
+{{< blocks/section color="dark" type="row" >}}
+
+{{% blocks/feature icon="fa-lightbulb" title="Git, Terminal, and QuickRun" url="https://github.com/fox0430/moe/blob/develop/documents/features.md" %}}
+See and jump between Git changes, open a shell in the built-in terminal, and run the current file with QuickRun, all without leaving the editor.
+{{% /blocks/feature %}}
+
+{{% blocks/feature icon="fa-lightbulb" title="Configure with TOML" url="https://github.com/fox0430/moe/blob/develop/documents/configfile.md" %}}
+Settings and key mappings live in a TOML file, and moe can complete its own options as you edit it. You can also change settings in the built-in configuration mode. EditorConfig is supported too.
+{{% /blocks/feature %}}
+
+{{% blocks/feature icon="fa-lightbulb" title="Backups and Crash Recovery" url="https://github.com/fox0430/moe/blob/develop/documents/features.md#automatic-backups" %}}
+Turn on automatic backups to keep earlier versions of your files and restore them from inside moe. If moe crashes, it tries to save your unsaved buffers so you can recover them the next time you start it.
 {{% /blocks/feature %}}
 
 {{< /blocks/section >}}
